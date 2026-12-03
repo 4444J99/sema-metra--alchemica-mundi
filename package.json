@@ -44,12 +44,12 @@
     "url": "git+https://github.com/4444J99/sema-metra--alchemica-mundi.git"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "commander": "15.1.0",
